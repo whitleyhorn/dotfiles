@@ -2,3 +2,6 @@
 	pager = delta
 [pull]
 	rebase = false
+[user]
+	name = Whitley Horn
+	email = 16406201+whitleyhorn@users.noreply.github.com
