@@ -1,5 +1,6 @@
 [core]
 	pager = delta
+	excludesfile = /Users/whitleyblaine/.gitignore_global
 [pull]
 	rebase = false
 [user]
