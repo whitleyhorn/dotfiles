@@ -1,0 +1,4 @@
+[core]
+	pager = delta
+[pull]
+	rebase = false
