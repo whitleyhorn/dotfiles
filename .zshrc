@@ -19,7 +19,8 @@ export PATH="$(brew --prefix)/opt/gnu-tar/libexec/gnubin:$PATH"
 export PATH="$(brew --prefix)/opt/make/libexec/gnubin:$PATH"
 export PATH="$(brew --prefix)/opt/gnu-getopt/bin:$PATH"
 
-# Git shortcuts
+# Aliases
+## Git
 alias g='git'
 alias ga='git add'
 alias gaa='git add --all'
@@ -36,7 +37,14 @@ alias gpl='git pull'
 alias gr='git remote -v'
 alias gs='git status -sb'   # short & branch view
 
+## Workflow
+alias courses='cd ~/Developer/courses'
+
 # Productivity
 bindkey '^[[A' up-line-or-search
 bindkey '^[[B' down-line-or-search
 alias dot='git --git-dir=/Users/whitleyblaine/.dotfiles --work-tree=/Users/whitleyblaine'
+
+# Appearance
+export TERM=xterm-256color
+export COLORTERM=truecolor
